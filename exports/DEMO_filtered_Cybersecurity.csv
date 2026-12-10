@@ -1,0 +1,9 @@
+Student_ID,Program,Academic_Year,Study_Hours_Per_Week,Attendance_Percent,Assignment_Score,Midterm_Score,Final_Exam_Score,Overall_Score,Grade
+DEMO0003,Cybersecurity,3,25,95,74,66,79,73.8,C
+DEMO0007,Cybersecurity,3,27,63,56,94,70,73.7,C
+DEMO0011,Cybersecurity,3,29,69,92,66,61,70.2,C
+DEMO0015,Cybersecurity,3,5,75,74,94,52,70.1,C
+DEMO0019,Cybersecurity,3,7,81,56,66,43,53.1,F
+DEMO0023,Cybersecurity,3,9,87,92,94,95,94.0,A
+DEMO0027,Cybersecurity,3,11,93,74,66,86,77.0,C
+DEMO0031,Cybersecurity,3,13,99,56,94,77,76.8,C
