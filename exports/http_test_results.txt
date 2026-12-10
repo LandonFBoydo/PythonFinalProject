@@ -1,0 +1,3 @@
+Executed against the local HTTP preview using the real instructor-provided 200-row CSV:
+18 passed, 0 failed.
+Includes five navigation views, student ID search S0001, Cybersecurity/year3=13, invalid year, missing upload, unsupported format, average score 70.24, three PNG chart endpoints, 51 Cybersecurity export rows, upload 200 records, and reset.

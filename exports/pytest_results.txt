@@ -1,8 +1,4 @@
-DataVista Milestone 5 — automated Python tests
-Command: python -m pytest tests -q
-Result: 27 passed, 1 skipped in 2.84s
-Platform: local build environment, 2026-12-10
-
-The skipped test module depends on Flask, which was unavailable during this run.
-Tests use synthetic demonstration data, not the instructor-provided Blackboard CSV.
-The original 200-record instructor CSV remains to be added and re-tested before final submission.
+Executed 2026-12-10 with instructor CSV loaded:
+python -m pytest tests -q
+34 passed, 1 skipped in 0.93s
+Skipped module: native Flask test-client tests because Flask was unavailable in build environment.

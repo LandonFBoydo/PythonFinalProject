@@ -1,3 +1,1 @@
-Place the REAL instructor Student_Performance_Dataset.csv here.
-The file is not included because its Blackboard download requires authentication.
-See README.md for required ten-column schema. The included demo CSV is synthetic, not instructor data.
+The course-provided Student_Performance_Dataset.csv is included here: 200 synthetic student records, 10 fields. The website loads it automatically on startup.

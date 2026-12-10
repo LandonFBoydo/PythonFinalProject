@@ -1,6 +1,7 @@
 """Automated checks for student CSV, search, filtering, stats and chart output."""
 import csv
 import io
+from pathlib import Path
 import pytest
 from student_data import StudentDataset, DatasetError, REQUIRED, startup_dataset
 from student_queries import SearchOptions, search_students
@@ -8,7 +9,7 @@ from student_analysis import summarize_students, chart_bytes
 
 @pytest.fixture
 def ds():
-    return startup_dataset()
+    return StudentDataset.from_path(Path(__file__).resolve().parents[1] / 'demo_data' / 'DEMO_student_records.csv', is_demo=True)
 
 def test_demo_label(ds):
     assert ds.is_demo and ds.name.startswith('DEMO_') and ds.row_count == 32

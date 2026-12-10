@@ -1,0 +1,38 @@
+{
+  "total_students": 200,
+  "average_score": 70.24,
+  "average_attendance": 78.74,
+  "average_study_hours": 16.17,
+  "highest_score": 94.1,
+  "lowest_score": 44.1,
+  "passing_count": 166,
+  "failing_count": 34,
+  "passing_percent": 83,
+  "grade_counts": {
+    "A": 8,
+    "B": 31,
+    "C": 53,
+    "D": 74,
+    "F": 34
+  },
+  "programs": {
+    "Computer Science": {
+      "count": 53,
+      "avg": 69.49
+    },
+    "Information Technology": {
+      "count": 41,
+      "avg": 72.39
+    },
+    "Cybersecurity": {
+      "count": 51,
+      "avg": 71.41
+    },
+    "Data Science": {
+      "count": 55,
+      "avg": 68.29
+    }
+  },
+  "missing_values": 0,
+  "duplicate_ids": 0
+}

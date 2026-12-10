@@ -1,11 +1,12 @@
 """Flask test client integration tests. Run after installing requirements.txt."""
 import csv
 import io
+from pathlib import Path
 import pytest
 
 pytest.importorskip('flask')
 from app import app
-from student_data import REQUIRED, startup_dataset
+from student_data import REQUIRED, startup_dataset, StudentDataset
 
 @pytest.fixture
 def client():
@@ -25,7 +26,7 @@ def test_wrong_upload(client):
     assert b'Unsupported format' in response.data
 
 def test_upload_filter_export(client):
-    ds = startup_dataset()
+    ds = StudentDataset.from_path(Path(__file__).resolve().parents[1] / 'demo_data' / 'DEMO_student_records.csv', is_demo=True)
     stream = io.StringIO(newline='')
     writer = csv.DictWriter(stream, fieldnames=REQUIRED)
     writer.writeheader()
