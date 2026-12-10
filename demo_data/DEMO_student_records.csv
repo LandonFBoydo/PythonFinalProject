@@ -1,0 +1,33 @@
+Student_ID,Program,Academic_Year,Study_Hours_Per_Week,Attendance_Percent,Assignment_Score,Midterm_Score,Final_Exam_Score,Overall_Score,Grade
+DEMO0001,Computer Science,1,11,73,56,52,53,53.5,F
+DEMO0002,Information Technology,2,18,84,65,59,66,63.7,D
+DEMO0003,Cybersecurity,3,25,95,74,66,79,73.8,C
+DEMO0004,Data Science,4,6,68,83,73,92,84.0,B
+DEMO0005,Computer Science,1,13,79,92,80,44,66.8,D
+DEMO0006,Information Technology,2,20,90,47,87,57,63.5,D
+DEMO0007,Cybersecurity,3,27,63,56,94,70,73.7,C
+DEMO0008,Data Science,4,8,74,65,45,83,67.1,D
+DEMO0009,Computer Science,1,15,85,74,52,96,77.3,C
+DEMO0010,Information Technology,2,22,96,83,59,48,60.1,D
+DEMO0011,Cybersecurity,3,29,69,92,66,61,70.2,C
+DEMO0012,Data Science,4,10,80,47,73,74,67.0,D
+DEMO0013,Computer Science,1,17,91,56,80,87,77.2,C
+DEMO0014,Information Technology,2,24,64,65,87,100,87.3,B
+DEMO0015,Cybersecurity,3,5,75,74,94,52,70.1,C
+DEMO0016,Data Science,4,12,86,83,45,65,63.5,D
+DEMO0017,Computer Science,1,19,97,92,52,78,73.7,C
+DEMO0018,Information Technology,2,26,70,47,59,91,70.4,C
+DEMO0019,Cybersecurity,3,7,81,56,66,43,53.1,F
+DEMO0020,Data Science,4,14,92,65,73,56,63.3,D
+DEMO0021,Computer Science,1,21,65,74,80,69,73.5,C
+DEMO0022,Information Technology,2,28,76,83,87,82,83.8,B
+DEMO0023,Cybersecurity,3,9,87,92,94,95,94.0,A
+DEMO0024,Data Science,4,16,98,47,45,47,46.4,F
+DEMO0025,Computer Science,1,23,71,56,52,60,56.6,F
+DEMO0026,Information Technology,2,4,82,65,59,73,66.8,D
+DEMO0027,Cybersecurity,3,11,93,74,66,86,77.0,C
+DEMO0028,Data Science,4,18,66,83,73,99,87.2,B
+DEMO0029,Computer Science,1,25,77,92,80,51,70.0,C
+DEMO0030,Information Technology,2,6,88,47,87,64,66.6,D
+DEMO0031,Cybersecurity,3,13,99,56,94,77,76.8,C
+DEMO0032,Data Science,4,20,72,65,45,90,70.2,C
